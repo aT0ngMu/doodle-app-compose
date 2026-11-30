@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Doodle</string>
+
+    <string name="tool_brush">Brush</string>
+    <string name="tool_eraser">Eraser</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_save">Save</string>
+    <string name="action_clear">Clear</string>
+    <string name="brush_size_label">Brush size: %1$d dp</string>
+    <string name="color_swatch">Color %1$d</string>
+    <string name="drawing_canvas">Drawing canvas</string>
+
+    <string name="saved_ok">Saved to Pictures/Doodles</string>
+    <string name="save_failed">Could not save the drawing</string>
+    <string name="nothing_to_save">Draw something first</string>
+
+    <string name="clear_title">Clear the canvas?</string>
+    <string name="clear_message">This removes every stroke and cannot be undone.</string>
+    <string name="clear_confirm">Clear</string>
+    <string name="clear_cancel">Cancel</string>
+</resources>
